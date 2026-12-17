@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_file">Apri file</string>
+    <string name="eraser">Gomma</string>
+    <string name="eyedropper">Contagocce</string>
+    <string name="bucket_fill">Riempi il secchio</string>
+    <string name="failed_to_load_image">Impossibile caricare l\'immagine %s</string>
+    <string name="show_brush_size">Dimensione della gomma</string>
+    <string name="allow_zooming_moving_canvas">Permetti l\'ingrandimento e lo spostamento con i gesti</string>
+    <string name="clear">Pulisci</string>
+    <string name="change_background_color">Cambia colore di sfondo</string>
+    <string name="app_launcher_name">Paint</string>
+    <string name="use_relative_brush_size">Regola la dimensione del pennello in base al livello di zoom</string>
+    <string name="clear_canvas_confirmation">Sei sicuro di voler cancellare la tela?</string>
+</resources>

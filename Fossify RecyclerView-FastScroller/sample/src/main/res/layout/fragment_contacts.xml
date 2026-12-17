@@ -1,0 +1,18 @@
+<com.qtalk.recyclerviewfastscroller.RecyclerViewFastScroller xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fast_scroller_contacts"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:handleHeight="32dp"
+    app:handleWidth="@dimen/default_handle_width"
+    app:popupDrawable="@drawable/contacts_fastscroller_drawable"
+    app:popupTextStyle="@style/ContactsPopupTextViewStyle">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/contacts_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/recycler_view_margin"
+        android:layout_marginRight="@dimen/recycler_view_margin"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"></androidx.recyclerview.widget.RecyclerView>
+</com.qtalk.recyclerviewfastscroller.RecyclerViewFastScroller>

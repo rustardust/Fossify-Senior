@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ComplexCondition:MyCanvas.kt$MyCanvas$!mIsBucketFillOn &amp;&amp; (!mAllowMovingZooming || (!mScaleDetector!!.isInProgress &amp;&amp; event.pointerCount == 1 &amp;&amp; !mWasMultitouch))</ID>
+    <ID>CyclomaticComplexMethod:MyCanvas.kt$MyCanvas$override fun onTouchEvent(event: MotionEvent): Boolean</ID>
+    <ID>EmptyCatchBlock:MainActivity.kt$MainActivity${ }</ID>
+    <ID>LargeClass:MainActivity.kt$MainActivity : SimpleActivityCanvasListener</ID>
+    <ID>MagicNumber:Config.kt$Config$40f</ID>
+    <ID>MagicNumber:MainActivity.kt$MainActivity$0.03f</ID>
+    <ID>MagicNumber:MainActivity.kt$MainActivity$100</ID>
+    <ID>MagicNumber:MainActivity.kt$MainActivity$100f</ID>
+    <ID>MagicNumber:MainActivity.kt$MainActivity$5f</ID>
+    <ID>MagicNumber:MainActivity.kt$MainActivity$70</ID>
+    <ID>MagicNumber:MyCanvas.kt$MyCanvas$100f</ID>
+    <ID>MagicNumber:MyCanvas.kt$MyCanvas.ScaleListener$0.1f</ID>
+    <ID>MagicNumber:MyCanvas.kt$MyCanvas.ScaleListener$10.0f</ID>
+    <ID>MaxLineLength:MyCanvas.kt$MyCanvas$if</ID>
+    <ID>MaxLineLength:SettingsActivity.kt$SettingsActivity$settingsUseEnglishHolder.beVisibleIf((config.wasUseEnglishToggled || Locale.getDefault().language != "en") &amp;&amp; !isTiramisuPlus())</ID>
+    <ID>SerialVersionUIDInSerializableClass:MyPath.kt$MyPath : PathSerializable</ID>
+    <ID>SwallowedException:MainActivity.kt$MainActivity$e: ActivityNotFoundException</ID>
+    <ID>SwallowedException:MainActivity.kt$MainActivity$e: Exception</ID>
+    <ID>SwallowedException:MyCanvas.kt$MyCanvas$e: Exception</ID>
+    <ID>SwallowedException:MyCanvas.kt$MyCanvas$e: ExecutionException</ID>
+    <ID>TooGenericExceptionCaught:MainActivity.kt$MainActivity$e: Exception</ID>
+    <ID>TooGenericExceptionCaught:MyCanvas.kt$MyCanvas$e: Exception</ID>
+    <ID>TooManyFunctions:MainActivity.kt$MainActivity : SimpleActivityCanvasListener</ID>
+    <ID>TooManyFunctions:MyCanvas.kt$MyCanvas : View</ID>
+    <ID>UnusedPrivateMember:MyPath.kt$MyPath$private fun readObject(inputStream: ObjectInputStream)</ID>
+    <ID>VariableNaming:MyCanvas.kt$MyCanvas$private val MAX_HISTORY_COUNT = 1000</ID>
+    <ID>VariableNaming:SaveImageDialog.kt$SaveImageDialog$private val SIMPLE_DRAW = "Fossify Paint"</ID>
+  </CurrentIssues>
+</SmellBaseline>

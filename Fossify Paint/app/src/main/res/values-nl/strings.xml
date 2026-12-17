@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_file">Bestand openen</string>
+    <string name="eraser">Gum</string>
+    <string name="eyedropper">Pipet</string>
+    <string name="failed_to_load_image">Kan bestand %s niet laden</string>
+    <string name="show_brush_size">Knop penceelgrootte tonen</string>
+    <string name="allow_zooming_moving_canvas">Met gebaren het canvas verplaatsen en inzoomen/uitzoomen</string>
+    <string name="clear">Wissen</string>
+    <string name="change_background_color">Achtergrondkleur wijzigen</string>
+    <string name="bucket_fill">Opvullen</string>
+    <string name="app_launcher_name">Tekenen</string>
+    <string name="use_relative_brush_size">Penceelgrootte aanpassen op basis van zoomniveau</string>
+    <string name="clear_canvas_confirmation">Het hele canvas wissen?</string>
+</resources>

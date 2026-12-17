@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_file">Ouvrir un fichier</string>
+    <string name="eraser">Gommer</string>
+    <string name="eyedropper">Pipette</string>
+    <string name="bucket_fill">Remplir</string>
+    <string name="failed_to_load_image">Échec du chargement de l\'image %s</string>
+    <string name="show_brush_size">Afficher l\'outil de sélection de la taille du pinceau</string>
+    <string name="allow_zooming_moving_canvas">Permettre de zoomer et de déplacer le canevas avec des gestes</string>
+    <string name="clear">Effacer</string>
+    <string name="change_background_color">Changer l\'arrière-plan</string>
+    <string name="app_launcher_name">Paint</string>
+    <string name="use_relative_brush_size">Ajuster la taille du pinceau en fonction du niveau de zoom</string>
+    <string name="clear_canvas_confirmation">Êtes-vous sûr de vouloir effacer le dessin ?</string>
+</resources>

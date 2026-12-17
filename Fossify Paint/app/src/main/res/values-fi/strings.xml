@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_file">Avaa tiedosto</string>
+    <string name="eraser">Pyyhekumi</string>
+    <string name="eyedropper">Silmätippari</string>
+    <string name="bucket_fill">Ämpärin täyttö</string>
+    <string name="failed_to_load_image">Kuvan %s lataaminen epäonnistui</string>
+    <string name="show_brush_size">Näytä siveltimen koon työkalu</string>
+    <string name="allow_zooming_moving_canvas">Salli zoomaus ja kankaan siirtäminen eleillä</string>
+    <string name="clear">Tyhjennä</string>
+    <string name="change_background_color">Vaihda taustaväriä</string>
+    <string name="app_launcher_name">Paint</string>
+    <string name="use_relative_brush_size">Säädä siveltimen kokoa zoomaustason mukaan</string>
+    <string name="clear_canvas_confirmation">Haluatko varmasti tyhjentää kankaan?</string>
+</resources>

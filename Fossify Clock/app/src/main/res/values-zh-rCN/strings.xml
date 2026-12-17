@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_launcher_name">时钟Beta</string>
+    <string name="time_zone">时区</string>
+    <string name="vibrate">振动</string>
+    <string name="no_days_selected">未选择任何日期</string>
+    <string name="clock">时钟</string>
+    <string name="timer">定时器</string>
+    <string name="stopwatch">秒表</string>
+    <string name="start_stopwatch">启动秒表</string>
+    <string name="lap">分段</string>
+    <string name="stopwatch_stopped">秒表已停止</string>
+    <string name="timer_stopped">已停止定时器</string>
+    <string name="max_reminder_duration">最长提醒持续时间</string>
+    <string name="time_expired">时间到</string>
+    <string name="clock_and_date">时钟和日期</string>
+    <string name="use_text_shadow">使用文字阴影</string>
+    <string name="swipe_right_to_dismiss">向右滑动关闭，向左滑动暂停。</string>
+    <string name="sort_by_creation_order">创建顺序</string>
+    <string name="sort_by_alarm_time">闹钟时间</string>
+    <string name="sort_by_day_and_alarm_time">按日期和闹钟时间</string>
+    <string name="analogue_clock">指针时钟</string>
+    <string name="digital_clock">数字时钟</string>
+    <string name="alarm_dismissed">闹钟已关闭</string>
+    <string name="select_timer_to_dismiss">选择要关闭的定时器</string>
+    <string name="select_alarm_to_dismiss">选择要关闭的闹钟</string>
+    <string name="alarm_created">闹钟已创建</string>
+    <string name="alarm_snoozed">闹钟已推迟 %s</string>
+    <string name="no_alarms_found">未找到闹钟</string>
+    <string name="add_alarm">添加闹钟</string>
+    <string name="no_timers_found">未找到定时器</string>
+    <string name="add_timer">添加定时器</string>
+    <string name="upcoming_alarm">预定的闹钟</string>
+    <string name="timers_notification_msg">定时器正在运行</string>
+    <string name="timer_single_notification_label_msg">定时器 %s 正在运行</string>
+    <string name="new_timer">新建计时器</string>
+    <plurals name="timer_notification_msg">
+        <item quantity="other">%d 个计时器正在运行</item>
+    </plurals>
+    <string name="clock_tab">时钟页面</string>
+    <string name="alarm_tab">闹钟页面</string>
+    <string name="stopwatch_tab">秒表页面</string>
+    <string name="timer_tab">定时器页面</string>
+    <string name="show_seconds">显示秒数</string>
+    <string name="increase_volume_gradually">音量渐增</string>
+    <string name="faq_1_title">如何更改秒表分段的排序？</string>
+    <string name="faq_1_text">点击任意列标题即可按该列排序，再次点击可切换升序或降序。</string>
+    <string name="settings_export_data">导出闹钟和定时器</string>
+    <string name="settings_import_data">导入闹钟和定时器</string>
+    <string name="sort_by_timer_duration">定时器时长</string>
+    <string name="not_scheduled">未设置</string>
+    <string name="missed_alarm">错过的闹钟</string>
+    <string name="replaced_by_another_alarm">已被另一个闹钟替代</string>
+    <string name="alarm_timed_out">闹钟已超时</string>
+    <string name="date_format">M月d日 EEE</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_file">Fájl megnyitása</string>
+    <string name="eraser">Radír</string>
+    <string name="eyedropper">Pipetta</string>
+    <string name="bucket_fill">Kitöltés</string>
+    <string name="failed_to_load_image">A(z) %s kép betöltése sikertelen</string>
+    <string name="show_brush_size">Ecsetméret eszköz megjelenítése</string>
+    <string name="allow_zooming_moving_canvas">A vászon kézmozdulatokkal történő nagyításának és mozgatásának engedélyezése</string>
+    <string name="clear">Törlés</string>
+    <string name="change_background_color">Háttérszín megváltoztatása</string>
+    <string name="app_launcher_name">Rajzoló</string>
+    <string name="use_relative_brush_size">Ecset méretezése a zoom-olás arányában</string>
+    <string name="clear_canvas_confirmation">Biztosan törölni szeretné a vásznat?</string>
+</resources>

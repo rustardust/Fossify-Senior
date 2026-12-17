@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_file">Abrir ficheiro</string>
+    <string name="eraser">Borrador</string>
+    <string name="eyedropper">Contagotas</string>
+    <string name="bucket_fill">Recheo do balde</string>
+    <string name="failed_to_load_image">Produciuse un erro ao cargar a imaxe %s</string>
+    <string name="show_brush_size">Mostrar ferramenta do tamaño do pincel</string>
+    <string name="allow_zooming_moving_canvas">Permite facer zoom e mover o lenzo cos xestos</string>
+    <string name="clear">Limpar</string>
+    <string name="change_background_color">Cambiar a cor do fondo</string>
+    <string name="app_launcher_name">Pintar</string>
+    <string name="use_relative_brush_size">Axustar o tamaño do pincel segundo o nivel de zoom</string>
+    <string name="clear_canvas_confirmation">Está certo de querer limpar o lenzo?</string>
+</resources>

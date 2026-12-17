@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_file">Buka file</string>
+    <string name="eraser">Penghapus</string>
+    <string name="eyedropper">Penitis warna</string>
+    <string name="bucket_fill">Penuhi ember</string>
+    <string name="failed_to_load_image">Gagal memuat gambar %s</string>
+    <string name="show_brush_size">Tampilkan tombol ukuran kuas</string>
+    <string name="allow_zooming_moving_canvas">Perbolehkan perbesaran dan menggerakkan kanvas dengan gestur</string>
+    <string name="clear">Hapus</string>
+    <string name="change_background_color">Ubah warna latar</string>
+    <string name="app_launcher_name">Paint</string>
+</resources>

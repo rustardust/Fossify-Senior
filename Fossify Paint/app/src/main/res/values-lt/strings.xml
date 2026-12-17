@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_file">Atverti bylą</string>
+    <string name="eraser">Trintukas</string>
+    <string name="failed_to_load_image">Nepavyko įkelti paveikslėlio %s</string>
+    <string name="show_brush_size">Rodyti teptuko dydžio įrankį</string>
+    <string name="clear">Išvalyti</string>
+    <string name="change_background_color">Pakeisti fono spalvą</string>
+</resources>
