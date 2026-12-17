@@ -10,6 +10,23 @@
 - **独立包名**：所有应用 `applicationId` 增加 `.senior` 后缀，可与官方 Fossify / F-Droid 版本共存，且不会被 F-Droid 更新覆盖；代码 `namespace` 保持上游不变。
 - **计算器中文语音播报**：顶栏语音开关，支持数字、小数点、正负号、四则运算与括号等符号以及结果的中文读法；清除键一次清空全部输入。全部使用本地离线音频，无需网络。
 
+## 测试机型
+
+| 项目 | 配置 |
+| --- | --- |
+| 机型 | motorola moto XT2533-4（`ZY32N7NFBM`） |
+| 系统 | Android 16 (API 36) |
+| 屏幕 | 1080×2400，540 dpi，最小宽度 **320dp** |
+| 字体/显示 | 系统字体与显示大小均为最大（字体缩放 200%） |
+
+## 适老化效果对比（测试机实拍）
+
+以下截图均来自上述测试机，系统字体与显示大小均为最大。
+
+| 系统内置电话（按键与文字重叠） | Fossify Senior 电话（拨号键盘清晰） |
+| --- | --- |
+| ![系统内置电话](docs/screenshots/phone-stock.png) | ![Fossify Senior 电话](docs/screenshots/phone-senior.png) |
+
 ## 应用列表
 
 | 项目目录 | 中文应用名 | applicationId | 版本 (versionCode) | GitHub Release |
